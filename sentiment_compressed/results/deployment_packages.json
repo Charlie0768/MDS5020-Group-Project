@@ -1,0 +1,47 @@
+[
+  {
+    "tier": "low",
+    "profile": "lightweight",
+    "zip": "sentiment_deploy_low.zip",
+    "zip_bytes": 1742073,
+    "uncompressed_bytes": 1753194,
+    "members": 11,
+    "sha256": "ef589a9f703eb30f6e02e471704bc82d3798ec1bff79c736bdcf2e01f3d74850",
+    "all_checksums_verified": true,
+    "extracted_clean_environment_test": {
+      "profile": "R3_nb",
+      "samples": 260,
+      "offline_passed": true
+    }
+  },
+  {
+    "tier": "medium",
+    "profile": "medium",
+    "zip": "sentiment_deploy_medium.zip",
+    "zip_bytes": 78187544,
+    "uncompressed_bytes": 124018755,
+    "members": 15,
+    "sha256": "7785b0ba208a47bd9e05a199f6a5e016b9e623294d17b76e50cc959f8e16e4dc",
+    "all_checksums_verified": true,
+    "extracted_clean_environment_test": {
+      "profile": "R4_semantic",
+      "samples": 260,
+      "offline_passed": true
+    }
+  },
+  {
+    "tier": "high",
+    "profile": "best",
+    "zip": "sentiment_deploy_high.zip",
+    "zip_bytes": 79918072,
+    "uncompressed_bytes": 125750905,
+    "members": 15,
+    "sha256": "997550afd4a91506baa1a587db859fe8a3f68874487ad391f0926564550f2246",
+    "all_checksums_verified": true,
+    "extracted_clean_environment_test": {
+      "profile": "R5_blend",
+      "samples": 260,
+      "offline_passed": true
+    }
+  }
+]

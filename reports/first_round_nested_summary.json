@@ -1,0 +1,175 @@
+{
+  "kind": "nested",
+  "fold_weighted_f1": [
+    0.8544864572665021,
+    0.8436322369305175,
+    0.8253403217321256,
+    0.8291216506774961,
+    0.8314824263907498
+  ],
+  "mean_fold_weighted_f1": 0.8368126185994782,
+  "std_fold_weighted_f1_ddof1": 0.012021307118827087,
+  "pooled_oof_metrics": {
+    "weighted_f1": 0.8368500196368177,
+    "macro_f1": 0.8204676283995258,
+    "classification_report": {
+      "-1": {
+        "precision": 0.7893023255813953,
+        "recall": 0.74072457442165,
+        "f1-score": 0.764242287773024,
+        "support": 2291.0
+      },
+      "1": {
+        "precision": 0.8623725671918443,
+        "recall": 0.891497005988024,
+        "f1-score": 0.8766929690260276,
+        "support": 4175.0
+      },
+      "accuracy": 0.8380760903185895,
+      "macro avg": {
+        "precision": 0.8258374463866198,
+        "recall": 0.816110790204837,
+        "f1-score": 0.8204676283995258,
+        "support": 6466.0
+      },
+      "weighted avg": {
+        "precision": 0.8364826934631807,
+        "recall": 0.8380760903185895,
+        "f1-score": 0.8368500196368177,
+        "support": 6466.0
+      }
+    },
+    "confusion_matrix_order_minus1_plus1": [
+      [
+        1697,
+        594
+      ],
+      [
+        453,
+        3722
+      ]
+    ],
+    "brier_score_positive": 0.11651297896820707,
+    "log_loss": 0.37329156475168496
+  },
+  "selected_configs": [
+    {
+      "features": "hybrid",
+      "model": "svm",
+      "C": 0.5,
+      "class_weight": null
+    },
+    {
+      "features": "hybrid",
+      "model": "svm",
+      "C": 0.5,
+      "class_weight": null
+    },
+    {
+      "features": "hybrid",
+      "model": "svm",
+      "C": 0.5,
+      "class_weight": null
+    },
+    {
+      "features": "hybrid",
+      "model": "lr",
+      "C": 2.0,
+      "class_weight": "balanced"
+    },
+    {
+      "features": "hybrid",
+      "model": "lr",
+      "C": 8.0,
+      "class_weight": "balanced"
+    }
+  ],
+  "has_cjk": {
+    "count": 1766,
+    "weighted_f1": 0.8867755759715449,
+    "macro_f1": 0.8794541316580656,
+    "classification_report": {
+      "-1": {
+        "precision": 0.8691588785046729,
+        "recall": 0.8291233283803864,
+        "f1-score": 0.8486692015209125,
+        "support": 673.0
+      },
+      "1": {
+        "precision": 0.8976868327402135,
+        "recall": 0.9231473010064044,
+        "f1-score": 0.9102390617952187,
+        "support": 1093.0
+      },
+      "accuracy": 0.8873159682899208,
+      "macro avg": {
+        "precision": 0.8834228556224433,
+        "recall": 0.8761353146933955,
+        "f1-score": 0.8794541316580656,
+        "support": 1766.0
+      },
+      "weighted avg": {
+        "precision": 0.8868151944613241,
+        "recall": 0.8873159682899208,
+        "f1-score": 0.8867755759715449,
+        "support": 1766.0
+      }
+    },
+    "confusion_matrix_order_minus1_plus1": [
+      [
+        558,
+        115
+      ],
+      [
+        84,
+        1009
+      ]
+    ],
+    "brier_score_positive": 0.08358130676752674,
+    "log_loss": 0.28097608874910635
+  },
+  "no_cjk": {
+    "count": 4700,
+    "weighted_f1": 0.8179816656188994,
+    "macro_f1": 0.7967829127959257,
+    "classification_report": {
+      "-1": {
+        "precision": 0.7553050397877984,
+        "recall": 0.703955500618047,
+        "f1-score": 0.7287268074216251,
+        "support": 1618.0
+      },
+      "1": {
+        "precision": 0.849937343358396,
+        "recall": 0.8802725502920181,
+        "f1-score": 0.8648390181702263,
+        "support": 3082.0
+      },
+      "accuracy": 0.8195744680851064,
+      "macro avg": {
+        "precision": 0.8026211915730972,
+        "recall": 0.7921140254550325,
+        "f1-score": 0.7967829127959257,
+        "support": 4700.0
+      },
+      "weighted avg": {
+        "precision": 0.8173596694909009,
+        "recall": 0.8195744680851064,
+        "f1-score": 0.8179816656188994,
+        "support": 4700.0
+      }
+    },
+    "confusion_matrix_order_minus1_plus1": [
+      [
+        1139,
+        479
+      ],
+      [
+        369,
+        2713
+      ]
+    ],
+    "brier_score_positive": 0.12888687962914355,
+    "log_loss": 0.4079786138198878
+  }
+}

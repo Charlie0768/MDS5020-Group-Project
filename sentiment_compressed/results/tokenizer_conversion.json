@@ -1,0 +1,8 @@
+{
+  "source_sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+  "output_sha256": "fadb0fd2707f618326b6d6a723240d2205c92167076a49de82372c02acc77d09",
+  "bytes": 5568996,
+  "vocabulary": 250002,
+  "training_performed": false,
+  "ids_scores_and_normalization_map_preserved": true
+}

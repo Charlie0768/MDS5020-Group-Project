@@ -1,0 +1,57 @@
+{
+  "best": {
+    "stage": "R5_blend",
+    "inner_f1": 0.8783079457321548,
+    "threshold": 0.6,
+    "semantic_weight": 0.75,
+    "lexical_stage": "R3_nb",
+    "lexical_config": {
+      "style": "nb",
+      "model": "lr",
+      "C": 0.5,
+      "weight": "balanced",
+      "alpha": 0.5
+    },
+    "semantic_config": {
+      "style": "semantic",
+      "model": "lr",
+      "C": 0.5,
+      "weight": "none"
+    }
+  },
+  "signature": "1cc53ced35f6010d6660006b3c6a2adcad7f3777fd55b71f5c85c8ef2e1d69ed",
+  "model_sha256": "de05184ef9dcf2bdbcfcabd3e7a481c94ec216c7f1fe66b44a9e38f89a110163",
+  "bytes": 1735969,
+  "all_stage_inner_scores": [
+    {
+      "stage": "R0_fixed_v1",
+      "inner_f1": 0.8340165033653272,
+      "threshold": 0.5
+    },
+    {
+      "stage": "R1_weight_threshold",
+      "inner_f1": 0.8363475213374999,
+      "threshold": 0.6
+    },
+    {
+      "stage": "R2_text",
+      "inner_f1": 0.8352422077319365,
+      "threshold": 0.55
+    },
+    {
+      "stage": "R3_nb",
+      "inner_f1": 0.8451907350187643,
+      "threshold": 0.65
+    },
+    {
+      "stage": "R4_semantic",
+      "inner_f1": 0.8582168839680219,
+      "threshold": 0.6
+    },
+    {
+      "stage": "R5_blend",
+      "inner_f1": 0.8783079457321548,
+      "threshold": 0.6
+    }
+  ]
+}

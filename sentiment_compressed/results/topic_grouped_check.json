@@ -1,0 +1,11 @@
+{
+  "method": "StratifiedGroupKFold on normalized full title; fixed sgd_10k configuration",
+  "fold_f1": [
+    0.9825245323414815,
+    0.9848435493641221,
+    0.9838644701142644,
+    0.979790479569475,
+    0.9884094969310853
+  ],
+  "mean_f1": 0.9838865056640858
+}

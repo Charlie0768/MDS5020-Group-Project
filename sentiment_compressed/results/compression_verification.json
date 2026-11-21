@@ -1,0 +1,50 @@
+{
+  "token_ids_match": 6466,
+  "additional_tokenizer_cases": 2002,
+  "offline_load_and_encoding_passed": true,
+  "max_vector_absolute_difference": 0.0,
+  "encoder_startup_and_all_rows_seconds": 21.027661875006743,
+  "outer_folds": [
+    {
+      "fold": 1,
+      "medium_weighted_f1": 0.8649055062739438,
+      "best_weighted_f1": 0.8843470483639304
+    },
+    {
+      "fold": 2,
+      "medium_weighted_f1": 0.852525355850449,
+      "best_weighted_f1": 0.8684576017150162
+    },
+    {
+      "fold": 3,
+      "medium_weighted_f1": 0.8559133984299521,
+      "best_weighted_f1": 0.8631426795018861
+    },
+    {
+      "fold": 4,
+      "medium_weighted_f1": 0.8603614868377752,
+      "best_weighted_f1": 0.869660166887159
+    },
+    {
+      "fold": 5,
+      "medium_weighted_f1": 0.8456902582895262,
+      "best_weighted_f1": 0.8742126323696556
+    }
+  ],
+  "final_profiles": {
+    "lightweight": {
+      "unchanged_labels": 6466,
+      "max_probability_difference": 0.0
+    },
+    "medium": {
+      "unchanged_labels": 6466,
+      "max_probability_difference": 0.0
+    },
+    "best": {
+      "unchanged_labels": 6466,
+      "max_probability_difference": 0.0
+    }
+  },
+  "medium_mean_fold_f1": 0.8558792011363293,
+  "best_mean_fold_f1": 0.8719640257675294
+}

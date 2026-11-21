@@ -1,0 +1,19 @@
+{
+  "best": {
+    "stage": "R3_nb",
+    "config": {
+      "style": "nb",
+      "model": "lr",
+      "C": 0.5,
+      "weight": "balanced",
+      "alpha": 0.5
+    },
+    "threshold": 0.65,
+    "inner_f1": 0.8451907350187643
+  },
+  "signature": "1cc53ced35f6010d6660006b3c6a2adcad7f3777fd55b71f5c85c8ef2e1d69ed",
+  "model_sha256": "43aa68dc57f48626b2f81f947378c9e3effb472f289aede264cca26849c9baa2",
+  "bytes": 1732591,
+  "refit_seconds": 1.2068090420216322,
+  "evaluation": "R3_nb outer five-fold mean F1 0.8469199848565336"
+}

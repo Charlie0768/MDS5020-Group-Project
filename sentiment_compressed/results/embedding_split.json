@@ -1,0 +1,14 @@
+{
+  "source_sha256": "783fea82d71a58179b830a4dbd2d58447e640609e98eedf9ffa12622d375a672",
+  "source_bytes": 118412398,
+  "encoder_bytes": 22398071,
+  "table_bytes": 96014336,
+  "encoder_sha256": "1e60263c82cf3e2cbd7eb2ff66e8c9718d08380b2c845dd7e91aa98d4f943810",
+  "table_sha256": "205734bc29a7418325cfe3a48d099c6c24ceea35b1cc31eaac178128d3efdd6f",
+  "shape": [
+    250037,
+    384
+  ],
+  "dtype": "uint8",
+  "change": "Move axis-0 Gather of unchanged UINT8 table to numpy memory-mapped lookup; remaining ONNX operators unchanged"
+}

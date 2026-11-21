@@ -1,0 +1,10 @@
+.git
+.venv*
+**/__pycache__
+**/*.log
+downloads
+Subtask1-sentiment_analysis
+Subtask2-topic_classification
+sentiment_round2
+sentiment_compressed
+reports

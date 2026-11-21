@@ -1,0 +1,23 @@
+[
+  {
+    "tier": "low",
+    "default_profile_correct": true,
+    "valid_cases": 259,
+    "invalid_cases": 5,
+    "passed": true
+  },
+  {
+    "tier": "medium",
+    "default_profile_correct": true,
+    "valid_cases": 259,
+    "invalid_cases": 5,
+    "passed": true
+  },
+  {
+    "tier": "high",
+    "default_profile_correct": true,
+    "valid_cases": 259,
+    "invalid_cases": 5,
+    "passed": true
+  }
+]

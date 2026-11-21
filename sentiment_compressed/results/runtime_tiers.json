@@ -1,0 +1,144 @@
+{
+  "environment": "macOS ARM64, local CPU, single worker",
+  "scope": "RSS includes interpreter/server/model; not Linux cgroup memory or built Docker image",
+  "runs": [
+    {
+      "profile": "none",
+      "topic_probe": "sgd_10k",
+      "rss_sampling_interval_ms": 20,
+      "startup_seconds": 0.7711250410648063,
+      "startup_peak_rss_mib": 130.234375,
+      "topic_http": {
+        "n": 20000,
+        "total_seconds": 12.127387684304267,
+        "mean_ms": 0.6063693842152134,
+        "p95_ms": 0.6602919893339276
+      },
+      "normal_workload_peak_rss_mib": 131.71875,
+      "peak_rss_including_startup_and_stress_mib": 131.71875,
+      "peak_rss_decimal_mb": 138.11712,
+      "final_rss_mib": 112.0625,
+      "rss_samples": 575
+    },
+    {
+      "profile": "none",
+      "topic_probe": "lr_40k",
+      "rss_sampling_interval_ms": 20,
+      "startup_seconds": 0.8657347089610994,
+      "startup_peak_rss_mib": 154.609375,
+      "topic_http": {
+        "n": 20000,
+        "total_seconds": 18.84145490976516,
+        "mean_ms": 0.9420727454882581,
+        "p95_ms": 1.0260021081194282
+      },
+      "normal_workload_peak_rss_mib": 155.078125,
+      "peak_rss_including_startup_and_stress_mib": 155.078125,
+      "peak_rss_decimal_mb": 162.6112,
+      "final_rss_mib": 124.171875,
+      "rss_samples": 879
+    },
+    {
+      "profile": "lightweight",
+      "topic_probe": "none",
+      "rss_sampling_interval_ms": 20,
+      "startup_seconds": 1.072090958012268,
+      "startup_peak_rss_mib": 237.84375,
+      "sentiment_http": {
+        "n": 6466,
+        "total_seconds": 4.834333883598447,
+        "mean_ms": 0.7476544824618694,
+        "p95_ms": 0.868010480189696
+      },
+      "all_sentiment_predictions_match": true,
+      "normal_workload_peak_rss_mib": 239.578125,
+      "peak_rss_including_startup_and_stress_mib": 239.578125,
+      "peak_rss_decimal_mb": 251.215872,
+      "final_rss_mib": 233.671875,
+      "rss_samples": 271
+    },
+    {
+      "profile": "medium",
+      "topic_probe": "none",
+      "rss_sampling_interval_ms": 20,
+      "startup_seconds": 1.0813259580172598,
+      "startup_peak_rss_mib": 340.03125,
+      "sentiment_http": {
+        "n": 6466,
+        "total_seconds": 26.423690440598875,
+        "mean_ms": 4.086558991741243,
+        "p95_ms": 6.223521282663569
+      },
+      "all_sentiment_predictions_match": true,
+      "normal_workload_peak_rss_mib": 343.375,
+      "peak_rss_including_startup_and_stress_mib": 343.375,
+      "peak_rss_decimal_mb": 360.054784,
+      "final_rss_mib": 299.21875,
+      "rss_samples": 1267
+    },
+    {
+      "profile": "best",
+      "topic_probe": "none",
+      "rss_sampling_interval_ms": 20,
+      "startup_seconds": 1.386652083019726,
+      "startup_peak_rss_mib": 445.359375,
+      "sentiment_http": {
+        "n": 6466,
+        "total_seconds": 30.75796000030823,
+        "mean_ms": 4.756875966642164,
+        "p95_ms": 7.320916483877227
+      },
+      "all_sentiment_predictions_match": true,
+      "normal_workload_peak_rss_mib": 448.703125,
+      "peak_rss_including_startup_and_stress_mib": 448.703125,
+      "peak_rss_decimal_mb": 470.499328,
+      "final_rss_mib": 296.65625,
+      "rss_samples": 1461
+    },
+    {
+      "profile": "best",
+      "topic_probe": "sgd_10k",
+      "rss_sampling_interval_ms": 20,
+      "startup_seconds": 1.6997975000413135,
+      "startup_peak_rss_mib": 448.234375,
+      "sentiment_http": {
+        "n": 6466,
+        "total_seconds": 30.465347521705553,
+        "mean_ms": 4.711621948918273,
+        "p95_ms": 7.080437469994649
+      },
+      "all_sentiment_predictions_match": true,
+      "topic_http": {
+        "n": 20000,
+        "total_seconds": 13.57829043676611,
+        "mean_ms": 0.6789145218383055,
+        "p95_ms": 0.7698771136347204
+      },
+      "normal_workload_peak_rss_mib": 450.265625,
+      "peak_rss_including_startup_and_stress_mib": 450.265625,
+      "peak_rss_decimal_mb": 472.137728,
+      "final_rss_mib": 335.578125,
+      "rss_samples": 2066
+    },
+    {
+      "profile": "best",
+      "topic_probe": "none",
+      "original_round2": true,
+      "rss_sampling_interval_ms": 20,
+      "startup_seconds": 1.4988171660806984,
+      "startup_peak_rss_mib": 899.03125,
+      "sentiment_http": {
+        "n": 6466,
+        "total_seconds": 23.964154064306058,
+        "mean_ms": 3.706179100573161,
+        "p95_ms": 5.938739544944838
+      },
+      "all_sentiment_predictions_match": true,
+      "normal_workload_peak_rss_mib": 901.984375,
+      "peak_rss_including_startup_and_stress_mib": 901.984375,
+      "peak_rss_decimal_mb": 945.799168,
+      "final_rss_mib": 560.25,
+      "rss_samples": 1170
+    }
+  ]
+}
