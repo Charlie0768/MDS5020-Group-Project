@@ -1,0 +1,9 @@
+{
+  "zip": "sentiment_deploy_week11.zip",
+  "sha256": "7f11e3afd7f4e9d0218703c1944bbac6d028487ef45537a223895d321fd8ed3a",
+  "zip_bytes": 92184440,
+  "uncompressed_bytes": 142277381,
+  "members": 23,
+  "zip_and_all_checksums_passed": true,
+  "extracted_offline_clean_environment_samples": 259
+}

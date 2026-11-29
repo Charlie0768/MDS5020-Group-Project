@@ -1,0 +1,203 @@
+{
+  "passed": true,
+  "checked_previous_files": 258,
+  "all_previous_files_unchanged": true,
+  "rows_per_stage": 6466,
+  "comparisons": [
+    {
+      "stage": "lemma",
+      "reference": "original_NB_LR",
+      "delta_mean_pp": 0.15851920818006127,
+      "delta_fold_pp": [
+        0.3105620545426735,
+        -0.146821990321222,
+        0.4211262111885383,
+        -0.20365658970978862,
+        0.41138635520010514
+      ],
+      "corrected": 64,
+      "new_errors": 54,
+      "errors": 976
+    },
+    {
+      "stage": "lemma_blend",
+      "reference": "original_blend",
+      "delta_mean_pp": 0.4294448981110821,
+      "delta_fold_pp": [
+        0.8737033855112264,
+        0.08062952649275923,
+        0.6044400678817508,
+        0.2634383382657757,
+        0.3250131724038985
+      ],
+      "corrected": 80,
+      "new_errors": 52,
+      "errors": 802
+    },
+    {
+      "stage": "lemma_stop",
+      "reference": "original_NB_LR",
+      "delta_mean_pp": 0.19246547772182376,
+      "delta_fold_pp": [
+        0.22929511731069052,
+        0.018029287485588075,
+        0.09845085829747191,
+        0.1906281607734317,
+        0.4259239647419366
+      ],
+      "corrected": 44,
+      "new_errors": 34,
+      "errors": 976
+    },
+    {
+      "stage": "lemma_stop_blend",
+      "reference": "original_blend",
+      "delta_mean_pp": 0.29145688979481,
+      "delta_fold_pp": [
+        0.5328468610122483,
+        0.0,
+        0.37673645862478233,
+        0.22268795693312082,
+        0.3250131724038985
+      ],
+      "corrected": 36,
+      "new_errors": 18,
+      "errors": 812
+    },
+    {
+      "stage": "lemma_stop_lm",
+      "reference": "original_NB_LR",
+      "delta_mean_pp": 0.8613655890192118,
+      "delta_fold_pp": [
+        0.9990234786610208,
+        0.838148666784877,
+        1.1309292837294316,
+        0.867001467535411,
+        0.4717250483853186
+      ],
+      "corrected": 119,
+      "new_errors": 66,
+      "errors": 933
+    },
+    {
+      "stage": "lemma_stop_lm_blend",
+      "reference": "original_blend",
+      "delta_mean_pp": 0.5139573759820659,
+      "delta_fold_pp": [
+        0.8972707015196368,
+        0.4147512870447123,
+        0.4508036232287571,
+        0.38572774304245216,
+        0.4212335250747712
+      ],
+      "corrected": 106,
+      "new_errors": 73,
+      "errors": 797
+    },
+    {
+      "stage": "lm",
+      "reference": "original_NB_LR",
+      "delta_mean_pp": 0.7149254998688592,
+      "delta_fold_pp": [
+        0.07397167572829044,
+        0.6010352789280637,
+        1.125315448809372,
+        0.919194966678949,
+        0.855110129199621
+      ],
+      "corrected": 96,
+      "new_errors": 51,
+      "errors": 941
+    },
+    {
+      "stage": "lm_blend",
+      "reference": "original_blend",
+      "delta_mean_pp": 0.4854489148015384,
+      "delta_fold_pp": [
+        1.4490261237418145,
+        0.32837670810648145,
+        0.530299731964512,
+        -0.3016915148798871,
+        0.4212335250747712
+      ],
+      "corrected": 107,
+      "new_errors": 76,
+      "errors": 799
+    },
+    {
+      "stage": "pure_nb",
+      "reference": "original_NB_LR",
+      "delta_mean_pp": -3.869920344926301,
+      "delta_fold_pp": [
+        -3.2544908058497857,
+        -4.487248453732096,
+        -3.700680659201072,
+        -4.7376353374908975,
+        -3.1695464683576535
+      ],
+      "corrected": 239,
+      "new_errors": 487,
+      "errors": 1234
+    },
+    {
+      "stage": "pure_nb_blend",
+      "reference": "original_blend",
+      "delta_mean_pp": -0.3085530281044213,
+      "delta_fold_pp": [
+        -0.09813122624910964,
+        -0.46253675047059906,
+        0.09666737440121587,
+        -0.2684142138512424,
+        -0.8103503243523713
+      ],
+      "corrected": 162,
+      "new_errors": 182,
+      "errors": 850
+    },
+    {
+      "stage": "selected",
+      "reference": "original_blend",
+      "delta_mean_pp": 0.49668246019441975,
+      "delta_fold_pp": [
+        0.8972707015196368,
+        0.32837670810648145,
+        0.4508036232287571,
+        0.38572774304245216,
+        0.4212335250747712
+      ],
+      "corrected": 104,
+      "new_errors": 72,
+      "errors": 798
+    },
+    {
+      "stage": "stop",
+      "reference": "original_NB_LR",
+      "delta_mean_pp": -0.017200066331477526,
+      "delta_fold_pp": [
+        -0.15528102727130344,
+        -0.07342095815772165,
+        -0.1463653534089171,
+        0.17197912829204354,
+        0.11708787888851102
+      ],
+      "corrected": 19,
+      "new_errors": 21,
+      "errors": 988
+    },
+    {
+      "stage": "stop_blend",
+      "reference": "original_blend",
+      "delta_mean_pp": 0.0671443316898479,
+      "delta_fold_pp": [
+        0.0,
+        -0.08068859808425533,
+        0.16122841912160624,
+        -0.07420882307542787,
+        0.32939066048731647
+      ],
+      "corrected": 12,
+      "new_errors": 8,
+      "errors": 826
+    }
+  ]
+}

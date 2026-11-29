@@ -1,0 +1,46 @@
+{
+  "environment": "macOS ARM64 CPU; clean deployment Python 3.12; single worker",
+  "scope": "Local RSS sampled every 10 ms including startup and stress; not final Linux cgroup or teammate final topic model",
+  "runs": [
+    {
+      "joint_topic_probe": false,
+      "startup_seconds": 4.762031208956614,
+      "startup_peak_mb": 681.443328,
+      "sentiment_http": {
+        "n": 6466,
+        "total_seconds": 34.0684067303082,
+        "mean_ms": 5.26885349989301,
+        "p95_ms": 7.833510753698647
+      },
+      "max_probability_difference": 4.440892098500626e-16,
+      "peak_rss_mb": 681.443328,
+      "peak_rss_mib": 649.875,
+      "rss_samples": 3409,
+      "all_6466_predictions_match": true,
+      "invalid_inputs_checked": 5
+    },
+    {
+      "joint_topic_probe": true,
+      "startup_seconds": 2.434216665918939,
+      "startup_peak_mb": 682.033152,
+      "sentiment_http": {
+        "n": 6466,
+        "total_seconds": 33.78595765295904,
+        "mean_ms": 5.225171304200285,
+        "p95_ms": 7.715030980762094
+      },
+      "max_probability_difference": 4.440892098500626e-16,
+      "topic_http": {
+        "n": 20000,
+        "total_seconds": 14.32824722735677,
+        "mean_ms": 0.7164123613678385,
+        "p95_ms": 0.8410062524490057
+      },
+      "peak_rss_mb": 682.033152,
+      "peak_rss_mib": 650.4375,
+      "rss_samples": 4508,
+      "all_6466_predictions_match": true,
+      "invalid_inputs_checked": 5
+    }
+  ]
+}
