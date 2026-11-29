@@ -41,7 +41,13 @@ for entry in read(ROOT/'results/comparison.json'):
                   'delta_mean_pp':float(np.mean(delta)*100),'delta_fold_pp':(delta*100).tolist(),
                   'corrected':int(np.sum((previous!=y)&(pred==y))),'new_errors':int(np.sum((previous==y)&(pred!=y))),
                   'errors':int(np.sum(pred!=y))})
-snapshot=read(ROOT/'results/previous_snapshot.json')
-assert all(hashlib.sha256((ROOT.parent/name).read_bytes()).hexdigest()==sha for name,sha in snapshot.items())
-dump(ROOT/'results/independent_audit.json',{'passed':True,'checked_previous_files':len(snapshot),'all_previous_files_unchanged':True,'rows_per_stage':len(y),'comparisons':audit})
+snapshot_path=ROOT/'results/previous_snapshot.json'
+preservation={'checked_previous_files':0,'all_previous_files_unchanged':None,
+              'preservation_scope':'Original local archive unavailable in public clone; score audit remains independent.'}
+if snapshot_path.exists():
+    snapshot=read(snapshot_path)
+    if all((ROOT.parent/name).is_file() for name in snapshot):
+        assert all(hashlib.sha256((ROOT.parent/name).read_bytes()).hexdigest()==sha for name,sha in snapshot.items())
+        preservation={'checked_previous_files':len(snapshot),'all_previous_files_unchanged':True}
+dump(ROOT/'results/independent_audit.json',{'passed':True,**preservation,'rows_per_stage':len(y),'comparisons':audit})
 print(json.dumps(audit,indent=2))

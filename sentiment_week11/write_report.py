@@ -47,7 +47,7 @@ lines += ['',f"全量数据上的内层选模确定研究候选：`{final['best'
     'LM 官方词典来自 [作者网站](https://sraf.nd.edu/loughranmcdonald-master-dictionary/)，1993–2025 版本。按标记 >0 获取当前有效词，未把负数的移除标记算作有效。它是英语词典，未称其对中文实现了相同覆盖。词形还原使用 [NLTK WordNetLemmatizer](https://www.nltk.org/api/nltk.stem.WordNetLemmatizer.html) 与英语词性标注。','',
     '纯 NB 的概率没有额外校准，其分类结果可以比较，概率可靠性不能由 F1 自动推断。所有资源只在本地使用，未调用云端大模型处理课程标题。','',
     '## 验证、限制和文件','',
-    f"独立重算全部 {len(rows)} 组结果的折级 F1 与混淆矩阵，核对每条样本标签和折号；新实现按原始配置重跑第一折，概率与上一轮完全一致。旧文件快照共 {audit['checked_previous_files']} 个，全部 SHA-256 未变。",'',
+    f"独立重算全部 {len(rows)} 组结果的折级 F1 与混淆矩阵，核对每条样本标签和折号；新实现按原始配置重跑第一折，概率与上一轮完全一致。" + (f"旧文件快照共 {audit['checked_previous_files']} 个，全部 SHA-256 未变。" if audit.get('all_previous_files_unchanged') else "本次环境未提供完整旧档案，跳过旧文件保存状态检查，不影响折外分数重算。"),'',
     '本轮复用已经被观察过的五折，并由此前错误分析及课件启发设计，因此是开发结果，存在跨轮选择影响。小幅上升不等于已经证明隐藏测试集同幅度提高。未改动主题任务或 GitHub 发布包。','',
     '文件入口：README.md（方法与复现）；results/comparison.csv（全部分数）；results/*_oof.csv（逐条折外预测）；results/independent_audit.json（独立检查及误判变化）；results/protocol.json（预设网格）；results/resource_provenance.json（资源来源和哈希）；results/final_selection.json（全量选模）；models/candidate.joblib（研究候选）。','']
 verification=read(ROOT/'results/candidate_verification.json')
