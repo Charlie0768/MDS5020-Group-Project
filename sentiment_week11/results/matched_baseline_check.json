@@ -1,0 +1,10 @@
+{
+  "fold": 1,
+  "config": {
+    "C": 0.5,
+    "alpha": 0.5,
+    "weight": "none"
+  },
+  "max_probability_difference": 0.0,
+  "passed": true
+}

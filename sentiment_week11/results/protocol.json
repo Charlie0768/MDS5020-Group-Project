@@ -1,0 +1,143 @@
+{
+  "data_sha256": "8813fe36a59f89b4d77d5b627b0da9df1a037dc0273c613d326e3b49a1097924",
+  "source_sha256": "c2bf922dce25b2ef206dceb56b7aab229e40abab3e07c101e33aab8f8df21cbe",
+  "lm_sha256": "e2d1328682bab7d2187684fb9f5420bb730401c9eefc00daf835edd203f4859d",
+  "styles": [
+    "lemma",
+    "stop",
+    "lemma_stop",
+    "lm",
+    "lemma_stop_lm",
+    "pure_nb"
+  ],
+  "grid": [
+    {
+      "C": 0.5,
+      "weight": "none",
+      "alpha": 0.5
+    },
+    {
+      "C": 0.5,
+      "weight": "balanced",
+      "alpha": 0.5
+    },
+    {
+      "C": 2.0,
+      "weight": "none",
+      "alpha": 0.5
+    },
+    {
+      "C": 2.0,
+      "weight": "balanced",
+      "alpha": 0.5
+    },
+    {
+      "C": 8.0,
+      "weight": "none",
+      "alpha": 0.5
+    },
+    {
+      "C": 8.0,
+      "weight": "balanced",
+      "alpha": 0.5
+    },
+    {
+      "C": 0.5,
+      "weight": "none",
+      "alpha": 1.0
+    },
+    {
+      "C": 0.5,
+      "weight": "balanced",
+      "alpha": 1.0
+    },
+    {
+      "C": 2.0,
+      "weight": "none",
+      "alpha": 1.0
+    },
+    {
+      "C": 2.0,
+      "weight": "balanced",
+      "alpha": 1.0
+    },
+    {
+      "C": 8.0,
+      "weight": "none",
+      "alpha": 1.0
+    },
+    {
+      "C": 8.0,
+      "weight": "balanced",
+      "alpha": 1.0
+    }
+  ],
+  "nbgrid": [
+    {
+      "kind": "multinomial",
+      "alpha": 0.1
+    },
+    {
+      "kind": "multinomial",
+      "alpha": 0.5
+    },
+    {
+      "kind": "multinomial",
+      "alpha": 1.0
+    },
+    {
+      "kind": "multinomial",
+      "alpha": 2.0
+    },
+    {
+      "kind": "complement",
+      "alpha": 0.1
+    },
+    {
+      "kind": "complement",
+      "alpha": 0.5
+    },
+    {
+      "kind": "complement",
+      "alpha": 1.0
+    },
+    {
+      "kind": "complement",
+      "alpha": 2.0
+    },
+    {
+      "kind": "bernoulli",
+      "alpha": 0.1
+    },
+    {
+      "kind": "bernoulli",
+      "alpha": 0.5
+    },
+    {
+      "kind": "bernoulli",
+      "alpha": 1.0
+    },
+    {
+      "kind": "bernoulli",
+      "alpha": 2.0
+    }
+  ],
+  "seed": 20261121,
+  "inner": 3,
+  "outer": 5,
+  "thresholds": [
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65
+  ],
+  "blend_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "caveat": "Development comparison on reused folds after previous error inspection; not fresh hidden-test evaluation"
+}

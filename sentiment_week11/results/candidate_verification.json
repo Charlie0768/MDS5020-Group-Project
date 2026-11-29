@@ -1,0 +1,14 @@
+{
+  "offline_socket_connections_blocked": true,
+  "checked_rows": 6466,
+  "max_probability_difference": 3.3306690738754696e-16,
+  "all_labels_match": true,
+  "raw_text_loop_seconds": 28.80417254101485,
+  "scope": "Research candidate direct inference; not production HTTP, startup memory, or Linux Docker measurement",
+  "model_sha256": "9a0b672a28fcfdc61d49281e255b290c6b3cb502eeb69b137185b47af86161cb",
+  "lexical_config": {
+    "C": 0.5,
+    "weight": "balanced",
+    "alpha": 1.0
+  }
+}

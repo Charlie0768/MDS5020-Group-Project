@@ -1,0 +1,13 @@
+{
+  "rows": 86553,
+  "active_categories": {
+    "Negative": 2345,
+    "Positive": 347,
+    "Uncertainty": 297,
+    "Litigious": 903,
+    "Strong_Modal": 19,
+    "Weak_Modal": 27,
+    "Constraining": 184
+  },
+  "removed_markers_treated_inactive": true
+}

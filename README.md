@@ -12,6 +12,12 @@
 - [资源原始记录](sentiment_compressed/results/runtime_tiers.json) · [压缩一致性验证](sentiment_compressed/results/compression_verification.json)
 - [双任务接口模板](integration/app.py) · [主题负责人待实现的适配器](integration/topic_adapter.py)
 
+## Week11 可选升级（2026-11-29，待组内审阅）
+
+新增 [Week11 情感优化与部署检查](sentiment_week11/部署检查与协作说明.md)：包含选模流程的五折 F1 为 **0.8769308504**，比原高档约高 **0.50 个百分点**；新包 ZIP **92.18 MB**、应用解压 **142.28 MB**、本地独立服务峰值约 **681 MB**，加旧主题轻量基线约 **682 MB**。内存成本高于旧高档，需与组员最终主题模型在 Linux 容器实测后再取舍。
+
+此升级通过独立分支/PR 交接，**原三档包、v1.0.0 稳定发布及现有默认配置继续有效**。可选包下载见 [v1.1.0-week11 预发布](https://github.com/Charlie0768/MDS5020-Group-Project/releases/tag/v1.1.0-week11)；审阅后可运行 `python scripts/download_week11.py`，具体步骤与新增依赖见上述说明。新文件集中于 `sentiment_week11/`，主题成员仍按既有分工继续工作。
+
 ## 1. 组员先看：我完成了什么，大家还要做什么
 
 ### 情感分析负责人已经完成的工作

@@ -1,0 +1,119 @@
+{
+  "best": {
+    "style": "lemma_stop_lm_blend",
+    "inner_f1": 0.8807771508411241,
+    "threshold": 0.6,
+    "semantic_weight": 0.75
+  },
+  "choices": [
+    {
+      "style": "original_R5_blend",
+      "inner_f1": 0.8783079457321548,
+      "threshold": 0.6
+    },
+    {
+      "style": "lemma",
+      "config": {
+        "C": 0.5,
+        "weight": "none",
+        "alpha": 0.5
+      },
+      "inner_f1": 0.8466814870163967,
+      "threshold": 0.65,
+      "seconds_classifier": 0.6557216659421101
+    },
+    {
+      "style": "lemma_blend",
+      "inner_f1": 0.879216506686185,
+      "threshold": 0.6,
+      "semantic_weight": 0.75
+    },
+    {
+      "style": "stop",
+      "config": {
+        "C": 0.5,
+        "weight": "balanced",
+        "alpha": 0.5
+      },
+      "inner_f1": 0.8461850249910244,
+      "threshold": 0.6,
+      "seconds_classifier": 0.6774882100289688
+    },
+    {
+      "style": "stop_blend",
+      "inner_f1": 0.8789129240470319,
+      "threshold": 0.6,
+      "semantic_weight": 0.75
+    },
+    {
+      "style": "lemma_stop",
+      "config": {
+        "C": 0.5,
+        "weight": "balanced",
+        "alpha": 0.5
+      },
+      "inner_f1": 0.8477924831375013,
+      "threshold": 0.6,
+      "seconds_classifier": 0.6863969170954078
+    },
+    {
+      "style": "lemma_stop_blend",
+      "inner_f1": 0.8792081134449784,
+      "threshold": 0.6,
+      "semantic_weight": 0.75
+    },
+    {
+      "style": "lm",
+      "config": {
+        "C": 0.5,
+        "weight": "none",
+        "alpha": 0.5
+      },
+      "inner_f1": 0.851211028932294,
+      "threshold": 0.65,
+      "seconds_classifier": 0.7658988330513239
+    },
+    {
+      "style": "lm_blend",
+      "inner_f1": 0.8807328243069369,
+      "threshold": 0.6,
+      "semantic_weight": 0.75
+    },
+    {
+      "style": "lemma_stop_lm",
+      "config": {
+        "C": 0.5,
+        "weight": "balanced",
+        "alpha": 1.0
+      },
+      "inner_f1": 0.8527086214476757,
+      "threshold": 0.65,
+      "seconds_classifier": 0.7228381668683141
+    },
+    {
+      "style": "lemma_stop_lm_blend",
+      "inner_f1": 0.8807771508411241,
+      "threshold": 0.6,
+      "semantic_weight": 0.75
+    },
+    {
+      "style": "pure_nb",
+      "config": {
+        "kind": "multinomial",
+        "alpha": 0.5
+      },
+      "inner_f1": 0.8064314374352796,
+      "threshold": 0.35,
+      "seconds_classifier": 0.015277125057764351
+    },
+    {
+      "style": "pure_nb_blend",
+      "inner_f1": 0.8675383552411288,
+      "threshold": 0.55,
+      "semantic_weight": 0.75
+    }
+  ],
+  "seconds_full_search_and_export": 80.91372137493454,
+  "reload_all_rows_matched": 6466,
+  "scope": "Research candidate; published deployment ZIPs unchanged. Production latency and Linux resources require separate verification."
+}
